@@ -32,6 +32,7 @@ watchfaces, or write your own firmware for the watch you own.
 |---|---|
 | [PROTOCOL.md](PROTOCOL.md) | GATT services, frame format, handshake, command table, health data, OTA |
 | [HARDWARE.md](HARDWARE.md) | Confirmed hardware boundaries & capability bits |
+| [DEVICE_HK10_PRO_MAX_PLUS.md](DEVICE_HK10_PRO_MAX_PLUS.md) | Second device (SiFli SoC): battery push, language IDs, mini-app list/uninstall, measurement types |
 | [README.ru.md](README.ru.md) | Русская версия |
 
 ## Quick start
